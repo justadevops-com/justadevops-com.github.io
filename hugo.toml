@@ -1,6 +1,11 @@
 baseURL = "https://justadevops.com/"
 title = "JustaDevOps"
 theme = "PaperMod"
+enableRobotsTXT = true
+
+[params]
+author = "Victor Fourneau"
+description = "Victor Fourneau's DevOps blog about AWS, Terraform, OpenTofu, Python and tech."
 
 [[menus.main]]
 name = "About me"
