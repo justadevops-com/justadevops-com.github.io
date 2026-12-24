@@ -3,7 +3,7 @@ title: About me
 description: "Victor Fourneau, senior DevOps engineer building, automating and securing AWS infrastructure with Terraform, OpenTofu and Python."
 ---
 
-I'm Victor Fourneau, a senior DevOps engineer with more than 9 years of experience building, automating and securing AWS infrastructure. I work mainly with Terraform, OpenTofu and Python. I'm fluent in French and English.
+I'm Victor Fourneau, a senior DevOps engineer with more than 9 years of experience building, automating and securing AWS infrastructure. I work mainly with Terraform, OpenTofu and Python. I'm fluent in French and English. I'm located in Quebec, Canada.
 
 ## Get in touch
 
