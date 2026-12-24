@@ -1,0 +1,7 @@
+baseURL = "https://justadevops.com/"
+title = "Just a DevOps"
+theme = "PaperMod"
+
+[[menus.main]]
+name = "About me"
+pageRef = "/about"
