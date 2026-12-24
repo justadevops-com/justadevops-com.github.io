@@ -8,11 +8,11 @@ I'm Victor Fourneau, a senior DevOps engineer with more than 9 years of experien
 
 - Email: [victor@justadevops.com](mailto:victor@justadevops.com)
 - LinkedIn: [VFourneau](https://www.linkedin.com/in/VFourneau)
-- GitHub: [justadevops-com](https://github.com/justadevops-com) [VictorFourneau](https://github.com/VictorFourneau)
+- GitHub: [justadevops-com](https://github.com/justadevops-com), [VictorFourneau](https://github.com/VictorFourneau)
 
 ## What I've worked on
 
-- **AWS as code:** running environments for multiple clients on ECS, EC2, Lambda RDS, S3, CloudFront and WAF with Terraform and OpenTofu.
+- **AWS as code:** running environments for multiple clients on ECS, EC2, Lambda, RDS, S3, CloudFront and WAF with Terraform and OpenTofu.
 - **Terraform migration:** moving existing infrastructure to Terraform.
 - **Automation:** deploying new environments with Python and Bash, and refreshing staging environments on demand.
 - **CI/CD:** building pipelines with GitHub Actions.
