@@ -1,0 +1,53 @@
+/* JustaDevOps brand colors: 0F0E1B 662D91 5A509F 4E71AE 35B3CB E0EBED */
+:root {
+    --theme: #fff;
+    --entry: #fff;
+    --primary: #0f0e1b;
+    --content: #0f0e1b;
+    --secondary: #5a509f;
+    --tertiary: #e0ebed;
+    --border: #e0ebed;
+    --code-bg: #e0ebed;
+    --code-block-bg: #0f0e1b;
+    --link: #662d91;
+}
+
+:root[data-theme="dark"] {
+    --theme: #0f0e1b;
+    --entry: #1c1b2b;
+    --primary: #e0ebed;
+    --content: #e0ebed;
+    --secondary: #9aa8b4;
+    --tertiary: #2d2c40;
+    --border: #2d2c40;
+    --code-bg: #2d2c40;
+    --code-block-bg: #1c1b2b;
+    --link: #35b3cb;
+}
+
+body {
+    font-family: Corbel, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Noka, Corbel, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-weight: 600;
+}
+
+.md-content a {
+    color: var(--link);
+}
+
+/* Show the logo in place of the site title. The title stays in the page for screen readers. */
+.logo a {
+    width: 208px;
+    height: 36px;
+    font-size: 0;
+    background: url("/logo.svg") center / contain no-repeat;
+}
+
+[data-theme="dark"] .logo a {
+    background-image: url("/logo-white.svg");
+}
